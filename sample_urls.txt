@@ -1,0 +1,13 @@
+https://example.com
+http://example.com
+https://example.com#faq
+HTTPS://EXAMPLE.COM/
+not-a-valid-url-format
+https://example.com/has space/invalid
+https://httpbin.org/status/200
+https://httpbin.org/redirect/2
+https://httpbin.org/status/401
+https://httpbin.org/status/403
+https://httpbin.org/status/404
+https://httpbin.org/status/500
+https://nonexistent-domain-for-link-checker-test-xyz.org

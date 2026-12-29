@@ -1,0 +1,34 @@
+[WORKING]          https://example.com (HTTP 200 OK)
+[DUPLICATE]        http://example.com (Duplicate entry (matches previously evaluated host and path))
+[DUPLICATE]        https://example.com#faq (Duplicate entry (matches previously evaluated host and path))
+[DUPLICATE]        HTTPS://EXAMPLE.COM/ (Duplicate entry (matches previously evaluated host and path))
+[INVALID]          not-a-valid-url-format (Invalid URL format (missing http/https scheme or contains spaces))
+[INVALID]          https://example.com/has space/invalid (Invalid URL format (missing http/https scheme or contains spaces))
+[WORKING]          https://httpbin.org/status/200 (HTTP 200 OK)
+[REDIRECTED]       https://httpbin.org/redirect/2 -> https://httpbin.org/get (Redirected (2 hops) to https://httpbin.org/get (HTTP 200))
+[AUTH_REQUIRED]    https://httpbin.org/status/401 (HTTP 401 Authentication/Access Restricted)
+[AUTH_REQUIRED]    https://httpbin.org/status/403 (HTTP 403 Authentication/Access Restricted)
+[NOT_FOUND]        https://httpbin.org/status/404 (HTTP 404 Not Found)
+[SERVER_ERROR]     https://httpbin.org/status/500 (HTTP 500 Server Error)
+[CONNECTION_ERROR] https://nonexistent-domain-for-link-checker-test-xyz.org (Connection failed (DNS lookup failure, connection refused, or SSL error))
+
+================================================================================
+                             LINK CHECK SUMMARY
+================================================================================
+Total Links Processed:   13
+--------------------------------------------------------------------------------
+OPERATIONAL / ACCESSIBLE:
+  - Working (2xx):        2
+  - Redirected:           1
+  - Auth Required:        2  [401/403 - restricted access, non-failure]
+  - Duplicate Entries:    3  [skipped re-checking]
+
+BROKEN / ISSUES FOUND:
+  - Not Found (404):      1
+  - Server Error (5xx):   1
+  - Timed Out:            0
+  - Connection/DNS Error: 1
+  - Invalid Format:       2
+================================================================================
+OVERALL RESULT: ATTENTION NEEDED (5 broken links found)
+================================================================================
